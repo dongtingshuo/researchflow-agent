@@ -1,0 +1,25 @@
+name: Bug report / 缺陷报告
+description: Report a reproducible ResearchFlow problem / 报告可复现的 ResearchFlow 问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / 模块
+      options: [Paper parsing, RAG and QA, Repository analysis, Experiment runner, Report generation, Web UI, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction / 复现步骤
+      description: Include command, sanitized input description, logs, Python version, and OS.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior / 预期行为
+    validations:
+      required: true

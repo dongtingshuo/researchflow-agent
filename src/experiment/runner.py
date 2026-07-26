@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import sys
 import time
 from typing import Iterable
 from uuid import uuid4
@@ -85,8 +86,11 @@ def run_command_candidate(
 
     if should_execute:
         try:
+            argv = candidate.argv()
+            if argv and argv[0].lower() in {"python", "python3"}:
+                argv[0] = sys.executable
             completed = subprocess.run(
-                candidate.argv(),
+                argv,
                 cwd=workspace,
                 text=True,
                 capture_output=True,
