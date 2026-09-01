@@ -13,7 +13,7 @@ dependencies = [
   "gradio>=4.44.0,<7",
   "PyMuPDF>=1.24.0,<2",
   "pdfplumber>=0.11.0,<1",
-  "sentence-transformers>=3.0.0,<6",
+  "sentence-transformers>=3.0.0,<7",
 ]
 
 [project.optional-dependencies]
