@@ -1,8 +1,9 @@
 # {{title}}
 
 [![Tests](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/tests.yml) [![Docs](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/docs.yml) [![HF publish](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/publish-hf-space.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/publish-hf-space.yml) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+[![Evidence Explorer](https://img.shields.io/badge/Hugging%20Face-Evidence%20Explorer-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/TingshuoDong/researchflow-agent)
 
-> Hugging Face publishing is gated and not reported as passing; see [HF publishing guide](HF-PUBLISH.md). / Hugging Face 自动发布尚待配置，徽章不代表已经发布成功。
+> The public Hugging Face Space is connected to the reviewed publishing workflow. See [HF publishing guide](HF-PUBLISH.md) for the scope and verification process. / 已接通公开 HF Space 自动发布，发布文件需通过回下载校验。
 
 **面向科研论文阅读、代码仓库分析、实验复现规划和证据核验的多工具 AI Agent 系统**
 **A multi-tool AI Agent system for paper-grounded research workflows, repository analysis, experiment planning, and evidence-aware verification**
