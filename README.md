@@ -3,6 +3,14 @@
 [![Tests](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/tests.yml) [![Docs](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/docs.yml) [![CD HF Space](https://img.shields.io/github/actions/workflow/status/dongtingshuo/researchflow-agent/publish-hf-space.yml?branch=main&event=push&label=CD%20HF%20Space)](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/publish-hf-space.yml) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 [![Evidence Explorer](https://img.shields.io/badge/Hugging%20Face-Evidence%20Explorer-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/TingshuoDong/researchflow-agent)
 
+![UI](https://img.shields.io/badge/UI-Gradio-F97316?style=flat)
+[![Tests](https://img.shields.io/badge/Tests-pytest-334155?style=flat)](.github/workflows/tests.yml)
+[![Coverage gate](https://img.shields.io/badge/Coverage%20gate-%3E%3D75%25-334155?style=flat)](.github/workflows/tests.yml)
+[![CI Python](https://img.shields.io/badge/CI%20Python-3.10%20%2F%203.11%20%2F%203.12-3776AB?style=flat)](.github/workflows/tests.yml)
+![Workflow](https://img.shields.io/badge/Workflow-Evidence--grounded%20agent-334155?style=flat)
+![Output](https://img.shields.io/badge/Output-Markdown%20reports-334155?style=flat)
+[![Release](https://img.shields.io/github/v/release/dongtingshuo/researchflow-agent)](https://github.com/dongtingshuo/researchflow-agent/releases/latest)
+
 > The public Hugging Face Space is connected to the reviewed publishing workflow. See [HF publishing guide](HF-PUBLISH.md) for the scope and verification process. / 已接通公开 HF Space 自动发布，发布文件需通过回下载校验。
 
 **面向科研论文阅读、代码仓库分析、实验复现规划和证据核验的多工具 AI Agent 系统**
