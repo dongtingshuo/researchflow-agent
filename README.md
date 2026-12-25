@@ -1,5 +1,9 @@
 # ResearchFlow-Agent
 
+[![Tests](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/tests.yml) [![Docs](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/docs.yml) [![HF publish](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/publish-hf-space.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/researchflow-agent/actions/workflows/publish-hf-space.yml) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+
+> Hugging Face publishing is gated and not reported as passing; see [HF publishing guide](HF-PUBLISH.md). / Hugging Face 自动发布尚待配置，徽章不代表已经发布成功。
+
 **面向科研论文阅读、代码仓库分析、实验复现规划和证据核验的多工具 AI Agent 系统**
 **A multi-tool AI Agent system for paper-grounded research workflows, repository analysis, experiment planning, and evidence-aware verification**
 
@@ -356,3 +360,18 @@ ResearchFlow-Agent 用于辅助科研工作流，不替代人工复核。论文�
 ## Hugging Face publishing / 自动发布
 
 See [Publishing guide / 发布说明](HF-PUBLISH.md) for the reviewed artifact and demo publication workflow.
+
+## Documentation source / 文档统一来源
+
+Edit shared facts in `docs/project-docs.json` and platform-specific wording in
+`docs/readme-templates/`. Run `python scripts/render_project_docs.py`
+to regenerate the documented outputs; `--check` verifies them without writing.
+GitHub Actions validates on pull requests and regenerates tracked documents on
+the default branch. Do not edit generated documents directly.
+
+在 `docs/project-docs.json` 更新共用事实，在 `docs/readme-templates/`
+维护各平台的表达模板。执行 `python scripts/render_project_docs.py`
+生成各平台文档；`--check` 仅校验，不写文件。默认分支上的 Actions
+自动更新已纳入版本管理的生成文档；请勿直接编辑生成结果。
+
+[Documentation source / 文档统一来源](docs/DOCUMENTATION_SOURCE.md)

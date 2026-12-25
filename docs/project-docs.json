@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "values": {
+    "title": "ResearchFlow-Agent",
+    "space_title": "ResearchFlow Agent · Evidence Explorer",
+    "space_short_description": "Inspect evidence from a reproducible toy run.",
+    "license": "MIT",
+    "hf_license": "mit",
+    "repository_url": "https://github.com/dongtingshuo/researchflow-agent",
+    "summary_en": "ResearchFlow-Agent helps users connect paper evidence, repository structure, candidate reproduction commands, execution logs, metric comparison, and Markdown reports in one local-first workflow",
+    "summary_zh": "ResearchFlow-Agent 用于把论文证据、代码仓库结构、候选复现命令、运行日志、指标对比和 Markdown 报告组织成一个本地优先、可复核的科研工作流"
+  },
+  "outputs": [
+    {
+      "template": "docs/readme-templates/github.md.in",
+      "output": "README.md"
+    },
+    {
+      "template": "docs/readme-templates/hf-space.md.in",
+      "output": "hf-space/README.md"
+    }
+  ]
+}
