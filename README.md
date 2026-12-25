@@ -19,6 +19,8 @@ ResearchFlow-Agent is a professional research workflow assistant. It is designed
 
 ResearchFlow-Agent 是一个专业科研工作流助手，目标是让论文证据、代码证据、日志、指标和生成报告更容易检查与维护。
 
+**Interactive demo / 在线演示:** [ResearchFlow Agent Evidence Explorer](https://huggingface.co/spaces/TingshuoDong/researchflow-agent). This static bilingual demo replays a deterministic toy experiment; it does not execute arbitrary code or represent scientific benchmark results. / 此中英双语静态演示回放固定玩具实验，不执行任意代码，不代表真实科研基准成绩。
+
 ## Core Features / 核心功能
 
 | Capability | English | 中文 |
@@ -350,3 +352,7 @@ This project is released under the MIT License. See [LICENSE](LICENSE).
 ResearchFlow-Agent supports research workflows, but it does not replace human review. Paper facts, experiment metrics, reproduction results, and report conclusions should be checked against source evidence.
 
 ResearchFlow-Agent 用于辅助科研工作流，不替代人工复核。论文事实、实验指标、复现结果和报告结论都应与来源证据核对。
+
+## Hugging Face publishing / 自动发布
+
+See [Publishing guide / 发布说明](HF-PUBLISH.md) for the reviewed artifact and demo publication workflow.
